@@ -1,7 +1,6 @@
 <!-- ```
 Agregar un Logo
 ``` -->
-
 Cansado de que la IA te escriba código que no se parece a ti?
 
 Yo tambien. Por eso hice esto.
@@ -33,6 +32,14 @@ En vez de andar explicando cada vez "pon las llaves asi, los imports aca, las fu
 ---
 
 ## instalar
+
+### con skills.sh
+
+```bash
+npx skills add yoyiyoniu/self-clone
+```
+
+### manual
 
 ```bash
 git clone https://github.com/yoyiyoniu/self-clone ~/dev/self-clone
